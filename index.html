@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Халис — цифровое портфолио</title>
+    <meta
+      name="description"
+      content="Личный сайт-портфолио: проекты, навыки и способы связи."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="header">
+      <a class="brand" href="#top" aria-label="На главную">
+        <span class="brand-mark">Х</span>
+        <span>PORTFOLIO</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Добро пожаловать</p>
+          <h1>Создаю сайты,<br /><em>которые работают.</em></h1>
+          <p class="lead">
+            Современный веб-дизайн, понятная структура и удобство для людей.
+            Превращаю идеи в быстрые и аккуратные цифровые продукты.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">
+              Связаться со мной
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="#skills">Что я умею</a>
+          </div>
+        </div>
+
+        <div class="portrait" aria-label="Графическое изображение профиля">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="portrait-ring">
+            <div class="portrait-inner">
+              <span>Х</span>
+            </div>
+          </div>
+          <div class="status-card">
+            <span class="status-dot"></span>
+            <div>
+              <strong>Открыт к проектам</strong>
+              <small>Готов начать работу</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Обо мне</p>
+          <h2>Простые решения<br />для сложных задач.</h2>
+        </div>
+        <div class="about-card">
+          <p>
+            Я создаю понятные и современные сайты с вниманием к деталям.
+            Работаю над визуальным стилем, адаптивностью и удобством каждого
+            элемента интерфейса.
+          </p>
+          <div class="metrics">
+            <div><strong>100%</strong><span>Удовлетворённость</span></div>
+            <div><strong>24/7</strong><span>Связь с клиентом</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Навыки</p>
+          <h2>Чем я могу помочь</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Веб-разработка</h3>
+            <p>Быстрые и адаптивные страницы, которые корректно работают на всех устройствах.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <div class="skill-icon">◫</div>
+            <h3>Веб-дизайн</h3>
+            <p>Современный визуальный стиль и продуманная структура интерфейса.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <div class="skill-icon">✦</div>
+            <h3>Цифровые решения</h3>
+            <p>Помощь в оформлении идеи, создании макета и запуске готового результата.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow"><span></span> Контакты</p>
+        <h2>Есть идея для проекта?</h2>
+        <p>Напишите мне — обсудим задачу и найдём лучшее решение.</p>
+        <a class="button button-primary" href="mailto:hello@example.com">
+          Написать письмо
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">
+        <span class="brand-mark">Х</span>
+        <span>PORTFOLIO</span>
+      </a>
+      <p>© <span id="year"></span> Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
